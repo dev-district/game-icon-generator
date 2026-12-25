@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev District Game Icon Generator"
+  short_description: "Design glossy game logos and readable square icons"
+  default_prompt: "Use $game-logo-studio to make a transparent game logo for Frost Rush."
